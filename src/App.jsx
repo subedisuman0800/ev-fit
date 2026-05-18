@@ -10,10 +10,7 @@ function App() {
   return (
     <>
       
-
-      Hello world
-
-      hi world
+Hello, how are you
     </>
   )
 }
