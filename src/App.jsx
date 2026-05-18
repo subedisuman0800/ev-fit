@@ -13,6 +13,14 @@ function App() {
 Hello, how are you
 
 where do you live?
+
+<div>
+  this is a new div
+</div>
+<div>
+  this is another div
+</div>
+<input type='button' value={"Click Me"}/>
     </>
   )
 }
